@@ -29,10 +29,18 @@ After signing up, and verifying your account, you'll be ready to start organizin
 
 
 ## 2 - Campaign
-Organization is important. Please take a moment to start a new campaign for your social media page with a descriptor like, "Instagram - Halloween Spookfest 2020)
+If you do not have a paid account, then you will not have access to this organizer. Please skip to Step 3.
+
+Start a new campaign for your social media page with a descriptor like, "Instagram - Halloween Spookfest 2020)
 
 The Campaign Creation button is the same as Link creation. You'll find the orange button at the top of your account page.
+![Bitly link creation button](https://github.com/sstrantham/technicalwriting/blob/main/Screen%20Shot%202020-12-15%20at%206.26.30%20PM.png)
+Click the arrow and select "Campaign." 
 
+
+## 3 - Link
+Click the orange button above for "LINK," and a right sidebar will prompt you for more information.
+_Tip: Press "B" while on the dashboard page as a shortcut._
 
 For more questions, [contact me by email.](mailto:example@gmail.com) I'm more than happy to answer any concerns.
 

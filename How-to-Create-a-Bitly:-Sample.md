@@ -35,6 +35,7 @@ Start a new campaign for your social media page with a descriptor like, "Instagr
 
 The Campaign Creation button is the same as Link creation. You'll find the orange button at the top of your account page.
 ![Bitly link creation button](https://github.com/sstrantham/technicalwriting/blob/main/Screen%20Shot%202020-12-15%20at%206.26.30%20PM.png)
+
 Click the arrow and select "Campaign." 
 
 
@@ -52,7 +53,7 @@ Place the link you want to shorten in the box and click "Create."
 Take the time to detail your link so you can find it later:
 
 1. Title: Name the link by the destination site plus where you are hosting it. _E.g., Instagram to Merchandise Site_
-2. Customize Back-Half: Clickable links are more attractive when they detail where they are going. This also adds to their SEO value.
+2. Customize Back-Half: A clickable link is more attractive when the reader knows where they are going. This also adds to its SEO value.
 3. Tags: Labeling tags for similar links will help group them later for easy analysis.
 4. Hit "Save"
 
@@ -62,6 +63,6 @@ Please check the link by clicking on it to verify it's taking you to the correct
 
 
 
-
-Thank you for reading! For more questions, [contact me by email.](mailto:example@gmail.com) I'm more than happy to answer any concerns.
+## Thank you!
+For more questions, [contact me by email.](mailto:example@gmail.com) I'm more than happy to answer any concerns.
 
